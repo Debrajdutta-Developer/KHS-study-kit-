@@ -1,7 +1,7 @@
 /**
  * Legacy AI helper disabled.
  *
- * This module previously sent VITE_OPENAI_API_KEY from the browser directly
+ * This module previously sent a provider API key from the browser directly
  * to the provider. VITE_* values are bundled into client-side assets and are
  * not secrets. Active routes should use the server-side Supabase Edge
  * Functions exposed by aiClient.ts instead.
